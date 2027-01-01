@@ -14,3 +14,11 @@ wasm project
 - Restart one instance and verify traffic.
 - Prepare the configuration before the rollout.
 <!-- /docs:deployment:abe5e7cd -->
+
+<!-- docs:development:0e3a075a -->
+## Development
+
+Local development for wasm-awesome-utils should stay reproducible; pin tool versions where possible.
+
+- Describe the motivation and the behavior change in the pull request.
+<!-- /docs:development:0e3a075a -->
